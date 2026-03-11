@@ -2,3 +2,4 @@
 data/
 *.json
 *.txt
+__pycache__/
